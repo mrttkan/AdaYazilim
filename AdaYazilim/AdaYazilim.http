@@ -1,0 +1,6 @@
+@AdaYazilim_HostAddress = http://localhost:5001
+
+GET {{AdaYazilim_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
